@@ -1,0 +1,3 @@
+invoice_id;customer;product;quantity;price;total
+CSV-001;Анна Соколова;Блокнот;2;150,00 ₽;300,00 ₽
+CSV-002;Семён Орлов;Ручка;3;80,00 ₽;240,00 ₽

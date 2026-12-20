@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Чек {{ invoice_id }}</title>
+  <style>
+    body { color: #243447; font-size: 12pt; }
+    h1 { color: #154f67; font-size: 26pt; margin: 0 0 12pt; }
+    .meta { margin-bottom: 24pt; }
+    th { background: #154f67; color: white; }
+    .total { text-align: right; font-size: 15pt; font-weight: bold; margin-top: 16pt; }
+    .note { color: #687888; font-size: 9pt; }
+  </style>
+</head>
+<body>
+  <h1>Чек № {{ invoice_id }}</h1>
+  <p class="meta">Покупатель: {{ customer }}</p>
+  <table>
+    <thead><tr><th>Товар</th><th>Количество</th><th>Цена</th><th>Сумма</th></tr></thead>
+    <tbody><tr><td>{{ product }}</td><td>{{ quantity }}</td><td>{{ price }}</td><td>{{ total }}</td></tr></tbody>
+  </table>
+  <p class="total">Итого: {{ total }}</p>
+  <p class="note">Учебный образец. Не является фискальным документом.</p>
+</body>
+</html>

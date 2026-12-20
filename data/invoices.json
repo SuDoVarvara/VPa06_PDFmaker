@@ -1,0 +1,18 @@
+[
+  {
+    "invoice_id": "JSON-001",
+    "customer": "Алёна Петрова",
+    "product": "Карандаши",
+    "quantity": 2,
+    "price": "250,00 ₽",
+    "total": "500,00 ₽"
+  },
+  {
+    "invoice_id": "JSON-002",
+    "customer": "Иван Смирнов",
+    "product": "Папка",
+    "quantity": 1,
+    "price": "190,00 ₽",
+    "total": "190,00 ₽"
+  }
+]
